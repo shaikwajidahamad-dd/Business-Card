@@ -1,0 +1,21 @@
+body {
+  margin: 20px;
+}
+.img{
+  width:120px;
+}
+.Business_card {
+  display:flex;
+  margin: 0px auto;
+  width:400px;
+  background:#ddebf8;
+  border-bottom: 5px solid #d8cefe;
+  text-align:center;
+  padding : 20px 30px ; 
+  border-radius:5px;
+}
+.txt{
+  font-family:verdana,Geneva,sans-serif;
+  margin-left:50px;
+  color:#2b2839;
+}
